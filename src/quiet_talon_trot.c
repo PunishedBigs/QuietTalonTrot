@@ -5,7 +5,7 @@
 #include "recompconfig.h"
 #include "core2/statetimer.h"
 
-// Mutes Talon Trot noise
+
 RECOMP_PATCH void func_802A880C(s32 arg0) {
     if (!recomp_get_config_u32("_mute_talon_trot") && !stateTimer_isActive(STATE_TIMER_3_TURBO_TALON)) {
         if (arg0)
