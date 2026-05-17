@@ -4,7 +4,6 @@
 #include "recomputils.h"
 #include "recompconfig.h"
 #include "core2/statetimer.h"
-extern bool stateTimer_isActive(enum state_timer_e timer_id);
 
 // Mutes Talon Trot noise
 RECOMP_PATCH void func_802A880C(s32 arg0) {
