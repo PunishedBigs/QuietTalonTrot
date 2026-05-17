@@ -11,3 +11,10 @@
 patches.map
 build/
 .vscode/settings.json
+/include/dummy_headers/dummy.h
+/src/.vs/src/FileContentIndex
+/src/.vs/src/v17
+/src/.vs
+/src/always_tumble_jump.c
+/src/always_tumble_jump.c
+/src/always_tumble_jump.c
